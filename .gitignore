@@ -1,0 +1,58 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases and persistent data
+*.db
+*.sqlite
+*.sqlite3
+qdrant_storage/
+data/
+
+# Logs and temporary test outputs
+*.log
+pytest_error.txt
+qdrant_test_error.txt
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Node and package-manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Test and coverage outputs
+.coverage.*
+coverage/
+.nyc_output/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git temporary files
+*.swp
+*.swo

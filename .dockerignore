@@ -1,0 +1,41 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and vector storage
+*.db
+*.sqlite
+*.sqlite3
+qdrant_storage/
+data/
+
+# Test and temporary files
+tests/
+qdrant_test_error.txt
+*.log
+.coverage
+htmlcov/
+
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+
+# Git and editor files
+.git/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
